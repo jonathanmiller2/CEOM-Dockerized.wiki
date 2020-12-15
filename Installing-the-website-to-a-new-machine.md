@@ -6,7 +6,7 @@ The process might change as either Docker or the website updates, but the genera
 
 2. Clone this repository onto the machine.
 
-3. Manually add the .env and .env.db files to the cloned directory. They should be placed adjacent to the docker-compose.yml and .git files, directly under the EOMF-Dockerized directory. The structure of these files will be shown in another one of these github wiki pages, if you do not have a copy of these environment files.
+3. Manually add the .env and .env.db files to the cloned directory. They should be placed adjacent to the docker-compose.yml and .git files, directly under the EOMF-Dockerized directory. The structure of these files is [shown here](https://github.com/jonathanmiller2/EOMF-Dockerized/wiki/Environment-File-Structure-(.env-and-.env.db)), if you do not have a copy of these environment files.
 
 4. At this point, you may need to change some of the permissions of the project's files. This is tricky if you want to do it in an extremely secure way, but if you want to do it the simple (but probably insecure) way, then you can simply run `sudo chmod 777 -R EOMF-Dockerized/` in the parent directory that you cloned the project to. It may be possible to skip this step, but you might have issues, such as uploaded images being refused due to the lack of write access.
 
