@@ -1,4 +1,4 @@
-The two required environment files for the website are simply named `.env`, and `.env.db`. Both should be placed in the EOMF-Dockerized/ directory, alongside the .git and docker-compose.yml files.
+The two required environment files for the website are simply named `.env`, and `.env.db`. Both should be placed in the `EOMF-Dockerized/` directory, alongside the .git and docker-compose.yml files.
 
 Their structure looks like this:
 
