@@ -9,4 +9,4 @@
 
 ### Important note:
 If left unchecked, Docker will completely fill the machine's disk with unused hashes, networks, builds, and other unneeded garbage.  
-To remedy this, simply run `docker system prune` now and then to delete all unused Docker info.
+To remedy this, simply run `sudo docker system prune` now and then to delete all unused Docker info.
