@@ -1,9 +1,9 @@
 ### To stop the website
-1. CD into the EOMF-Dockerized/ directory, where the docker-compose.yml file is.
+1. CD into the CEOM-Dockerized/ directory, where the docker-compose.yml file is.
 2. Run the command `sudo docker-compose down`
 
 ### To start the website
-1. CD into the EOMF-Dockerized/ directory, where the docker-compose.yml file is.
+1. CD into the CEOM-Dockerized/ directory, where the docker-compose.yml file is.
 2. Try running the command `sudo docker-compose up`.
 3. If it does not work, you may need to try running the command `sudo docker-compose build`. Then retry `sudo docker-compose up`.
 
