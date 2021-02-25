@@ -20,7 +20,7 @@ Child.html:
 ```
 In this example, requesting parent.html will show `Hello world!`, but requesting child.html will _only_ show `I am replacing the content of the parent file`.
 
-## Usage on the EOMF Website
+## Usage on the CEOM Website
 
 In base.html, at the time of writing, there is this block of html:
 
